@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог — White Line</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <img src="assets/images/logo.png" alt="White Line Logo">
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="catalog.html" class="active">Каталог</a>
+    <a href="cart.html">Корзина</a>
+    <a href="profile.html">Профиль</a>
+    <a href="admin.html">Админ</a>
+  </nav>
+</header>
+
+<section class="catalog-page">
+
+  <h2 class="catalog-title">Каталог снаряжения</h2>
+
+  <!-- ФИЛЬТРЫ -->
+  <div class="catalog-filters">
+    <select id="categoryFilter">
+      <option value="all">Все категории</option>
+      <option value="ski">Лыжи</option>
+      <option value="boots">Ботинки</option>
+      <option value="clothes">Одежда</option>
+    </select>
+
+    <select id="sortPrice">
+      <option value="default">Сортировка</option>
+      <option value="asc">Цена ↑</option>
+      <option value="desc">Цена ↓</option>
+    </select>
+  </div>
+
+  <!-- КАРТОЧКИ -->
+  <section class="catalog" id="catalog"></section>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/images/logo.png" alt="White Line">
+      <p>Экипировка для гор и скорости.  
+      Выбирай уверенность на каждом спуске.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Навигация</h4>
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="cart.html">Корзина</a>
+      <a href="profile.html">Профиль</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Помощь</h4>
+      <a href="checkout.html">Доставка и оплата</a>
+      <a href="#">Возврат</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#">Контакты</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Связь</h4>
+      <p>📍 Казахстан</p>
+      <p>✉️ support@whiteline.kz</p>
+      <p>📞 +7 (777) 777-77-77</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 White Line. Все права защищены.
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>

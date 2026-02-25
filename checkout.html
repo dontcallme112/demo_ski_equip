@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>White Line - Оформление заказа</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <img src="assets/images/logo.png" alt="White Line Logo">
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="catalog.html" >Каталог</a>
+            <a href="cart.html" class="active">Корзина</a>
+            <a href="profile.html">Профиль</a>
+            <a href="admin.html">Админ</a>
+        </nav>
+    </header>
+    <section class="checkout">
+        <h2>Оформление заказа</h2>
+
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Имя" required>
+            <input type="text" id="phone" placeholder="Телефон" required>
+            <input type="text" id="address" placeholder="Адрес доставки" required>
+
+            <button type="submit">Оформить заказ</button>
+        </form>
+
+        <p id="orderTotal"></p>
+    </section>
+
+    <script src="js/checkout.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/snow.js"></script>
+</body>
+</html>
